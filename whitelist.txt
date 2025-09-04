@@ -1,0 +1,4 @@
+baidu.com
+*.baidu.com
+chrome://policy
+chrome://settings
